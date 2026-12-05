@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="14dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="R2 SYNC LITE PRO" android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvDashboard" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Storage dashboard — login untuk memuat statistik" android:padding="12dp"
+            android:layout_marginTop="8dp" android:background="#EEEEEE"/>
+        <Button android:id="@+id/btnProfiles" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="PROFILES / GANTI WORKER"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Worker URL" android:textStyle="bold" android:layout_marginTop="8dp"/>
+        <EditText android:id="@+id/etServer" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="https://xxx.workers.dev" android:inputType="textUri" android:singleLine="true"/>
+        <EditText android:id="@+id/etPass" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Password Worker" android:inputType="textPassword" android:singleLine="true"/>
+        <Button android:id="@+id/btnAuth" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="LOGIN"/>
+        <TextView android:id="@+id/tvStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Belum login" android:textStyle="bold" android:padding="5dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnBack" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="BACK"/>
+            <Button android:id="@+id/btnRefresh" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="REFRESH"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvPath" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="/" android:fontFamily="monospace" android:padding="6dp"/>
+        <Button android:id="@+id/btnSort" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="URUTKAN: UKURAN TERBESAR"/>
+        <EditText android:id="@+id/etSearch" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Cari file/folder..." android:singleLine="true"/>
+        <ListView android:id="@+id/lvFiles" android:layout_width="match_parent" android:layout_height="250dp"
+            android:layout_marginTop="4dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnUpload" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="UPLOAD"/>
+            <Button android:id="@+id/btnNewFolder" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="+ FOLDER"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnPickDir" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="TAMBAH FOLDER SYNC"/>
+            <Button android:id="@+id/btnToggle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="AUTO-SYNC OFF"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnSyncHere" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="SYNC KE FOLDER R2 YANG DIBUKA"/>
+        <Button android:id="@+id/btnBackup" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="BACKUP FOLDER LOKAL KE R2"/>
+        <TextView android:id="@+id/tvSync" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Auto-sync: OFF" android:textStyle="bold" android:padding="5dp"/>
+        <TextView android:id="@+id/tvTransfer" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Transfer queue: idle" android:padding="5dp"/>
+        <TextView android:id="@+id/tvLog" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="monospace" android:textSize="11sp" android:layout_marginTop="4dp"
+            android:textIsSelectable="true"/>
+    </LinearLayout>
+</ScrollView>
